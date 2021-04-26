@@ -15,7 +15,8 @@ Interactions
 
 交互是作为场景实现的方法，寻找场景中相关的角色，然后激活调用其领域方法。
 设计者的工作就是把这个用例转化为类似交易的算法，如下： 1.源账户开始交易事务 2.源账户确认余额可用 3.源账户减少其帐目 4.源账户请求目标账户增加其帐目 5.源账户请求目标账户更新其日志 log 6.源账户结束交易事务 7.源账户显示给账户拥有人转账成功。
-  -> template <class ConcreteAccountType>
+
+   template <class ConcreteAccountType>
 class TransferMoneySourceAccount: public MoneySource
 {
 private:
